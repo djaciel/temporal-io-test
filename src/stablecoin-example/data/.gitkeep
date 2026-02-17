@@ -1,0 +1,4 @@
+# This folder will contain runtime data files:
+# - transactions.json
+# - notifications.json
+# - metrics.json

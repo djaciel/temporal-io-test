@@ -1,0 +1,26 @@
+[
+  {
+    "id": "email-1708123456789-xyz",
+    "userId": "user-xyz789",
+    "type": "email",
+    "template": "deposit-processing",
+    "message": "Your deposit is being processed",
+    "timestamp": "2026-02-16T10:30:05.000Z"
+  },
+  {
+    "id": "email-1708123470000-abc",
+    "userId": "user-xyz789",
+    "type": "email",
+    "template": "deposit-confirmed",
+    "message": "Your stablecoins have been minted successfully!",
+    "timestamp": "2026-02-16T10:31:10.000Z"
+  },
+  {
+    "id": "push-1708123471000-def",
+    "userId": "user-xyz789",
+    "type": "push",
+    "template": "custom",
+    "message": "1500 stablecoins minted successfully! Tx: 0x12345678...",
+    "timestamp": "2026-02-16T10:31:11.000Z"
+  }
+]

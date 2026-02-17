@@ -1,0 +1,22 @@
+[
+  {
+    "id": "tx-1708123456789-abc123",
+    "userId": "user-xyz789",
+    "amount": 1500,
+    "bankTxId": "bank-AbC123XyZ",
+    "ethTxHash": "0x1234567890abcdef1234567890abcdef1234567890abcdef1234567890abcdef",
+    "status": "COMPLETED",
+    "createdAt": "2026-02-16T10:30:00.000Z",
+    "updatedAt": "2026-02-16T10:31:15.000Z"
+  },
+  {
+    "id": "tx-1708123460000-def456",
+    "userId": "user-abc456",
+    "amount": 2500,
+    "bankTxId": "bank-DeF456UvW",
+    "status": "FAILED",
+    "createdAt": "2026-02-16T10:32:00.000Z",
+    "updatedAt": "2026-02-16T10:32:30.000Z",
+    "failureReason": "Compliance check failed: Transaction flagged by AML system"
+  }
+]

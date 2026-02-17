@@ -1,0 +1,28 @@
+{
+  "name": "temporal-test",
+  "version": "1.0.0",
+  "description": "TypeScript project",
+  "packageManager": "pnpm@10.29.3",
+  "main": "dist/index.js",
+  "scripts": {
+    "basic-start": "ts-node src/basic-example/worker.ts",
+    "basic-workflow": "ts-node src/basic-example/client.ts",
+    "stablecoin:orchestration": "ts-node src/stablecoin-example/workers/orchestration-worker.ts",
+    "stablecoin:bank": "ts-node src/stablecoin-example/workers/bank-worker.ts",
+    "stablecoin:blockchain": "ts-node src/stablecoin-example/workers/blockchain-worker.ts",
+    "stablecoin:compliance": "ts-node src/stablecoin-example/workers/compliance-worker.ts",
+    "stablecoin:deposit": "ts-node src/stablecoin-example/client.ts",
+    "build": "tsc"
+  },
+  "devDependencies": {
+    "@types/node": "^25.2.3",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.7.2"
+  },
+  "dependencies": {
+    "@temporalio/client": "^1.14.1",
+    "@temporalio/worker": "^1.14.1",
+    "@temporalio/workflow": "^1.14.1",
+    "nanoid": "^5.1.6"
+  }
+}
